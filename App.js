@@ -1,20 +1,11 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import RegistrationScreen from "./screens/RegistrationScreen"
+import CounterScreen from "./screens/CounterScreen";
+import FruitListScreen from "./screens/FruitListScreen";
+import TipCalculatorScreen from "./screens/TipCalculatorScreen";
 
 export default function App() {
-  return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
-  );
-}
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+  // return <RegistrationScreen />;
+  // return <CounterScreen />;
+  // return <FruitListScreen />;
+  return <TipCalculatorScreen />;
+};
